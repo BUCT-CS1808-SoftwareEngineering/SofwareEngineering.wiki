@@ -33,7 +33,7 @@
 
 >   `[wiki文档说明的链接](wiki文档说明)`
 >
->   生成的链接就像下面这样 [wiki文档说明的链接](https://github.com/BUCT-CS1808-SoftwareEngineering/SofwareEngineering/wiki/wiki文档说明)
+>   生成的链接就像下面这样 [wiki文档说明的链接](https://github.com/BUCT-CS1808-SoftwareEngineering/SofwareEngineering/wiki/Wiki文档规范)
 
 \##图片链接 图片链接同样,也是使用相对地址的链接方法。 `![链接图片标题](链接的图片地址)` 首先，
 
