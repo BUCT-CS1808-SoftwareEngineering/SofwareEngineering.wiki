@@ -40,7 +40,7 @@
 1.  将你的要引入的图片添加进`images`文件夹中
 2.  在文档中使用下面的代码引用即可
 
->   如`![系统组成结构](images/system-model.png)`的例子如下： ![系统组成结构](https://github.com/buctcs1701-SEdesign/SEdesign-LibraryPlatfrom/wiki/images/system-model.png)
+>   如`![团](images/Group Department.png)`的例子如下： ![团结构](Images/Group Department.png)
 
 ## 同步说明！！注意！！
 
