@@ -16,10 +16,6 @@
 
 [第十二周周记](https://github.com/BUCT-CS1808-SoftwareEngineering/database-code/wiki/Team-5-Week-12-Notes)  
 
-[第十三周周记](https://github.com/BUCT-CS1808-SoftwareEngineering/database-code/wiki/Team-5-Week-13-Notes)  
-
-[第十四周周记](https://github.com/BUCT-CS1808-SoftwareEngineering/database-code/wiki/Team-5-Week-14-Notes)  
-
 ## 会议记录  
 
 [第六周会议记录](https://github.com/BUCT-CS1808-SoftwareEngineering/database-code/wiki/Team-5-Week-6-Conference)  
@@ -35,7 +31,3 @@
 [第十一周会议记录](https://github.com/BUCT-CS1808-SoftwareEngineering/database-code/wiki/Team-5-Week-11-Conference)  
 
 [第十二周会议记录](https://github.com/BUCT-CS1808-SoftwareEngineering/database-code/wiki/Team-5-Week-12-Conference)  
-
-[第十三周会议记录](https://github.com/BUCT-CS1808-SoftwareEngineering/database-code/wiki/Team-5-Week-13-Conference)  
-
-[第十四周会议记录](https://github.com/BUCT-CS1808-SoftwareEngineering/database-code/wiki/Team-5-Week-14-Conference)  
